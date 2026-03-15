@@ -94,7 +94,6 @@ La organización del proyecto es la siguiente:
 │ └── datos_ecommerce_conversion.csv # Datos originales
 ├── notebooks/
 │ └── main.ipynb # Jupyter Notebook con todo el análisis
-├── src/ # (vacío, reservado para futuros scripts)
 ├── datos_ecommerce_conversion.pdf # Descripción del contexto gerencial
 ├── final_report.pdf # Informe final del análisis
 ├── README.md # Este archivo
